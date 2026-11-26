@@ -2,7 +2,13 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24572217.svg)](https://doi.org/10.5281/zenodo.24572217)
 
-What 34 Shopify product feed apps cost, including [FeedShine](https://feedshine.app/), Simprosys, Multifeed, DataFeedWatch and Mulwi, at catalog sizes of 500, 1,000, 10,000 and 100,000 products. Each row also has the app's free plan or trial, how it bills, its Shopify App Store rating and review count, and the date it was checked.
+What 34 Shopify product feed apps cost, including [FeedShine, a Google Shopping feed app for Shopify](https://feedshine.app/), Simprosys, Multifeed, DataFeedWatch and Mulwi, at catalog sizes of 500, 1,000, 10,000 and 100,000 products. Each row also has the app's free plan or trial, how it bills, its Shopify App Store rating and review count, and the date it was checked.
+
+## About FeedShine
+
+FeedShine is a [Shopify product feed app](https://feedshine.app/) that builds and optimizes a [Google Shopping feed](https://feedshine.app/channels/google-shopping) from a Shopify catalog, with [AI-written product titles](https://feedshine.app/help/ai-written-product-titles) guided by Search Console queries and approved by the merchant. The same catalog also feeds a [ChatGPT product feed](https://feedshine.app/channels/chatgpt), [Meta catalog](https://feedshine.app/channels/facebook-instagram), [TikTok](https://feedshine.app/channels/tiktok), [Pinterest](https://feedshine.app/channels/pinterest) and [Microsoft Shopping](https://feedshine.app/channels/microsoft-bing), with [a separate feed for each Shopify market](https://feedshine.app/help/feeds-for-shopify-markets) on every paid plan. It checks barcodes before Google does, which helps [fix disapproved products in Google Merchant Center](https://feedshine.app/help/fix-disapproved-products-in-google). [FeedShine pricing](https://feedshine.app/pricing): free to 10 products, then $29 a month for 1,000 products.
+
+## Browse
 
 Browse it as a table: https://digital-darts.github.io/shopify-feed-app-pricing/. The live version, updated when the listings are re-read, is the [Feed Census pricing index](https://feedcensus.com/data/pricing-index/).
 
