@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+type: dataset
+title: "Shopify product feed app pricing index"
+authors:
+  - name: "Feed Census"
+version: "2026-11"
+date-released: "2026-11-26"
+doi: "10.5281/zenodo.24572217"
+license: CC-BY-4.0
+url: "https://feedcensus.com/data/pricing-index/"
+repository-code: "https://github.com/Digital-Darts/shopify-feed-app-pricing"
+keywords: [Shopify, product feed, Google Shopping, Merchant Center, app pricing]
